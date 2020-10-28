@@ -1,14 +1,13 @@
-Snort is an open-source, free and lightweight network intrusion detection system (NIDS) software for Linux and Windows to detect emerging threats. This procedure will guide you through the installation process on a Red Hat Enterprise Linux 8 server.
+Snort is an open-source, free and lightweight network intrusion detection system (NIDS) software for Linux and Windows to detect emerging threats. This procedure will guide you through the installation process on a CentOS 8 Linux server.
 
 > This document assumes that:
-> - you installed the RHEL 8 x64 Operating System according to [How to install RHEL 8 via kickstart](https://github.com/nomorespice/rhel8-howto/wiki/How-to-install-RHEL-8-via-kickstart)
+> - you installed the CentOS 8 x64 Operating System according to [How to install CentOS 8 via kickstart](https://github.com/nomorespice/centos8-howto/wiki/How-to-install-CentOS-8-via-kickstart)
 > - you are performing these tasks as root
 > - you are performing these tasks in order, as some tasks require others to be completed first
 
 ### Add the CodeReady Red Hat repository and install required software
 
 ```bash
-subscription-manager repos --enable=codeready-builder-for-rhel-8-x86_64-rpms
 dnf -y install bison flex libpcap-devel pcre-devel openssl-devel libdnet-devel libtirpc-devel libtool nghttp2 libnghttp2-devel
 mkdir /var/src
 ```
