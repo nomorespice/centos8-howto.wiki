@@ -502,10 +502,6 @@ EOT
 install udf /bin/true
 EOT
 
-/bin/cat << EOT >/etc/modprobe.d/vfat.conf
-install vfat /bin/true
-EOT
-
 /bin/cat << EOT >/etc/modprobe.d/dccp.conf
 install dccp /bin/true
 EOT
