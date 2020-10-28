@@ -5,7 +5,7 @@ Snort is an open-source, free and lightweight network intrusion detection system
 > - you are performing these tasks as root
 > - you are performing these tasks in order, as some tasks require others to be completed first
 
-### Add the CodeReady Red Hat repository and install required software
+### Install the required software
 
 ```bash
 dnf -y install bison flex libpcap-devel pcre-devel openssl-devel libdnet-devel libtirpc-devel libtool nghttp2 libnghttp2-devel
