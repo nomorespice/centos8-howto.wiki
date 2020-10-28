@@ -652,9 +652,7 @@ EOT
 /bin/chmod 600 /etc/audit/rules.d/audit.rules
 ```
 
-### Configure EPEL repository, subscription access and update the system
-
-> Be sure to modify the Red Hat subscription username and password.
+### Configure EPEL repository and update the system
 
 ```bash
 /usr/bin/dnf -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
