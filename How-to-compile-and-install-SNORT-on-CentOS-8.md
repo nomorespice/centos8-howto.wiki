@@ -121,7 +121,7 @@ semodule -i /var/src/my-snort.pp
 ### Download and install the PulledPork rule management script
 
 ```bash
-yum -y install perl-libwww-perl.noarch perl-Sys-Syslog.x86_64 perl-Archive-Tar.noarch perl-LWP-Protocol-https.noarch
+dnf -y install perl-libwww-perl.noarch perl-Sys-Syslog.x86_64 perl-Archive-Tar.noarch perl-LWP-Protocol-https.noarch
 wget https://raw.githubusercontent.com/shirkdog/pulledpork/master/pulledpork.pl -O /usr/local/bin/pulledpork.pl
 chmod 755 /usr/local/bin/pulledpork.pl
 ```
