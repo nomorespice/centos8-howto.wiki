@@ -83,7 +83,6 @@ mlocate
 net-tools
 net-snmp
 net-snmp-utils
-policycoreutils-python
 policycoreutils-python-utils
 postfix
 qperf
