@@ -315,7 +315,7 @@ EOT
 
 ```bash
 mkdir /script
-/bin/cat << EOT >/script/snort_update.sh
+/bin/cat <<\EOT >/script/snort_update.sh
 #!/bin/bash
 #
 # snort_update.sh
