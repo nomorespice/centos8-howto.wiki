@@ -29,7 +29,7 @@ echo "network --hostname=$NAME" >> /tmp/networkhost.txt
 
 install
 text
-url --url=http://192.168.1.10/rhel8
+url --url=http://192.168.1.10/centos8
 lang en_US.UTF-8
 keyboard --vckeymap=us --xlayouts='us'
 network --device=eth0 --onboot=on --activate
@@ -53,8 +53,8 @@ part /var/tmp --fstype="xfs" --ondisk=sda --size=2000 --fsoptions="nodev,noexec,
 part /var/log --fstype="xfs" --ondisk=sda --size=5000 --fsoptions="nodev,noexec,nosuid"
 part /var/log/audit --fstype="xfs" --ondisk=sda --size=5000 --fsoptions="nodev,noexec,nosuid"
 part / --fstype="xfs" --ondisk=sda --grow --size=200
-repo --name="BaseOS" --baseurl=http://192.168.1.10/mirror/rhel_8_x86_64/BaseOS
-repo --name="appstream" --baseurl=http://192.168.1.10/mirror/rhel_8_x86_64/AppStream
+repo --name="BaseOS" --baseurl=http://192.168.1.10/mirror/centos_8_x86_64/BaseOS
+repo --name="appstream" --baseurl=http://192.168.1.10/mirror/centos_8_x86_64/AppStream
 %packages --ignoremissing
 @core
 -iwl1000-firmware
